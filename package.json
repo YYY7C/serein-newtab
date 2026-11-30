@@ -13,11 +13,11 @@
     "package": "pwsh -NoProfile -File scripts/package.ps1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.10.0",
-    "@eslint/js": "^9.15.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.49.0",
     "axe-core": "^4.10.0",
-    "eslint": "^9.15.0",
+    "eslint": "^10.15.0",
     "prettier": "^3.3.3"
   }
 }
